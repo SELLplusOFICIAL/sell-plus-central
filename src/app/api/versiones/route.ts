@@ -38,6 +38,7 @@ export async function GET(req: NextRequest) {
       version: true,
       titulo: true,
       fileName: true,
+      externalUrl: true, // instalador alojado fuera de la Central (ej. GitHub Releases)
       fileSize: true,
       sha256: true,
       canal: true,

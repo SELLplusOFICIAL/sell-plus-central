@@ -305,7 +305,7 @@ export default function ActualizacionesTab() {
               </div>
               <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300">{oficial.resumen}</p>
 
-              {oficial.fileName && (
+              {(oficial.fileName || oficial.externalUrl) && (
                 <div className="mt-4 flex flex-wrap items-center gap-2.5">
                   <a
                     href={`/api/updates/download/${oficial.version}`}

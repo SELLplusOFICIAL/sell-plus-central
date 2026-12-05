@@ -5,6 +5,7 @@ export type VersionItem = {
   titulo: string
   resumen: string
   fileName: string | null
+  externalUrl: string | null
   fileSize: number | null
   sha256: string | null
   canal: string
