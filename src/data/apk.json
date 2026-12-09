@@ -1,19 +1,19 @@
 {
   "componente": "movil",
   "nombre": "CipherPoint Móvil (APK)",
-  "version": "8.1.14",
-  "fileName": "CipherPoint-Movil-8.1.14-Android.apk",
+  "version": "8.1.15",
+  "fileName": "CipherPoint-Movil-8.1.15-Android.apk",
   "fileSize": 23141713,
-  "sha256": "1c09e3c26cdd25865d6deed1a466f646d1c2b53c384aceffcab132d7d4f88264",
-  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.14/CipherPoint-Movil-8.1.14-Android.apk",
+  "sha256": "8ec48e6d054612a75039064120f023495a5af5ca86ef630479ebed60932ed466",
+  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.15/CipherPoint-Movil-8.1.15-Android.apk",
   "fecha": "2026-12-09",
   "requisitos": "Android 7 o superior · mismo WiFi de la tienda · PC con CipherPoint 8.0.2 o superior (funciona también con 7.0.3+)",
   "notas": [
-    "«Cifra Esmeralda» 8.1.14 — LA VISTA MÓVIL SOBREVIVE EN IPHONE: blindaje de almacenamiento (el modo privado de Safari ya no la tumba), campos a 16 px sin zoom al escribir, sin destello de toque y caché renovada (SW 8.1.14).",
-    "La PC 8.1.14 trae: buscador que encuentra TODO lo que existe (adiós al tope de 420 y al filtro que se comía los acentos), cobro en dólares con tu tipo de cambio, flechas para recorrer y Enter para elegir, tickets múltiples firmes (el cobro sale sobre el ticket seleccionado), buscador libre tras un código desconocido y scrollbar cómoda.",
-    "HISTORIAL DE CORTES Z DEL DUEÑO intacto (8.1.13): desglose completo de cada corte y «Mandar a imprimir en la PC» — candado doble.",
-    "Nota honesta: la firma del APK se renovó porque el taller perdió la llave de la 8.1.13 con el reciclado del taller — instala limpio UNA vez más (desinstala la 8.1.13 primero). La llave nueva vive ahora en una carpeta que sobrevive reciclajes.",
-    "El escáner por cámara en vivo de la cápsula sigue intacto; en iPhone la cámara en vivo exige conexión segura — usa la ruta por foto."
+    "«Cifra Violeta» 8.1.15 — LA CAJA SE VISTIÓ DE ALTA GAMA: la ventana de entradas/salidas trae el desglose completo del turno (cada movimiento con concepto, monto, hora y usuario), conceptos propios configurables («Configurar conceptos»), avisos antes de registrar un movimiento raro (concepto no reconocido o proveedor nuevo) y ahora puedes CORREGIR el concepto o CANCELAR un movimiento del turno vivo — con candados: cada quien lo suyo, el dueño/administración puede todo, y lo que ya pasó a un corte no se toca.",
+    "HISTORIAL DE TICKETS con buscador de verdad: encuentra por producto (incluso dentro de ventas mezcladas, sin importar acentos) y por forma de pago (efectivo, tarjeta, transferencia o mixto), con la lista ordenada por días (HOY / AYER / fecha).",
+    "En los tickets abiertos de Caja se ven las PIEZAS DISPONIBLES de cada producto («· quedan N»; en granel son kilos) y la tarjeta pasa a «Dinero en caja (turno)» con el dinero real del turno abierto y su hora de inicio.",
+    "FLECHAS REPARADAS (bug real de la 8.1.14, hallado y curado por la hornada): recorrer todo el programa con el teclado vuelve a funcionar. La hornada completa pasó la prueba del agente SIM10000: 12,362 personas-uso en 10 familias de situaciones, 0 hallazgos, 0 errores de servidor, p95 de 230 ms.",
+    "Firma ESTABLE: el APK 8.1.15 lleva la MISMA firma que la 8.1.14 — actualiza encima SIN desinstalar. Solo quien venga de la 8.1.13 o anterior necesita una instalación limpia una sola vez; de aquí en adelante las hornadas suben solas."
   ],
   "activo": true
 }
