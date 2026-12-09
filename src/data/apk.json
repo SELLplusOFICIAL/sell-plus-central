@@ -1,19 +1,19 @@
 {
   "componente": "movil",
   "nombre": "CipherPoint Móvil (APK)",
-  "version": "8.1.13",
-  "fileName": "CipherPoint-Movil-8.1.13-Android.apk",
+  "version": "8.1.14",
+  "fileName": "CipherPoint-Movil-8.1.14-Android.apk",
   "fileSize": 23141713,
-  "sha256": "0aa0919cfadac09dc73dda1cd4a5cb74aa3b308bedc291f5e3b6de7bb4a297de",
-  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.13/CipherPoint-Movil-8.1.13-Android.apk",
-  "fecha": "2026-12-08",
+  "sha256": "1c09e3c26cdd25865d6deed1a466f646d1c2b53c384aceffcab132d7d4f88264",
+  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.14/CipherPoint-Movil-8.1.14-Android.apk",
+  "fecha": "2026-12-09",
   "requisitos": "Android 7 o superior · mismo WiFi de la tienda · PC con CipherPoint 8.0.2 o superior (funciona también con 7.0.3+)",
   "notas": [
-    "«Cifra Detalle» 8.1.13 — EL APK AHORA LLEVA LA MISMA VERSIÓN QUE EL PROGRAMA (8.1.13), para no confundirse jamás. CAMBIA LA FIRMA: instala limpio UNA sola vez (desinstala la 7.1.2 antes); de aquí en adelante todas las hornadas se instalan encima sin desinstalar nada.",
-    "Historial de cortes Z en el celular — SOLO EL DUEÑO: cada corte con su desglose completo (ventas por método, tickets, entradas, salidas, arqueo con la diferencia pintada, departamentos) y el botón «Mandar a imprimir en la PC».",
-    "El corte de caja del celular mantiene la misma aritmética que la PC: mismo turno, mismo folio Z, mismo ticket en la cola de impresión (PC 8.1.12+).",
-    "Escáner nativo intacto: cámara en vivo real (CameraX + ML Kit, funciona sin internet), 12 formatos (EAN-13, EAN-8, UPC, Code128, Code39, ITF, Codabar, QR, DataMatrix, PDF417, Aztec), marco animado, linterna, álbum, zoom.",
-    "Configuración y sesión intactas: permisos seleccionables, sonido/vibración/linterna del escáner, auto-conexión al abrir y memoria de tu emparejamiento."
+    "«Cifra Esmeralda» 8.1.14 — LA VISTA MÓVIL SOBREVIVE EN IPHONE: blindaje de almacenamiento (el modo privado de Safari ya no la tumba), campos a 16 px sin zoom al escribir, sin destello de toque y caché renovada (SW 8.1.14).",
+    "La PC 8.1.14 trae: buscador que encuentra TODO lo que existe (adiós al tope de 420 y al filtro que se comía los acentos), cobro en dólares con tu tipo de cambio, flechas para recorrer y Enter para elegir, tickets múltiples firmes (el cobro sale sobre el ticket seleccionado), buscador libre tras un código desconocido y scrollbar cómoda.",
+    "HISTORIAL DE CORTES Z DEL DUEÑO intacto (8.1.13): desglose completo de cada corte y «Mandar a imprimir en la PC» — candado doble.",
+    "Nota honesta: la firma del APK se renovó porque el taller perdió la llave de la 8.1.13 con el reciclado del taller — instala limpio UNA vez más (desinstala la 8.1.13 primero). La llave nueva vive ahora en una carpeta que sobrevive reciclajes.",
+    "El escáner por cámara en vivo de la cápsula sigue intacto; en iPhone la cámara en vivo exige conexión segura — usa la ruta por foto."
   ],
   "activo": true
 }
