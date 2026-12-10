@@ -1,19 +1,19 @@
 {
   "componente": "movil",
   "nombre": "CipherPoint Móvil (APK)",
-  "version": "8.1.15",
-  "fileName": "CipherPoint-Movil-8.1.15-Android.apk",
+  "version": "8.1.16",
+  "fileName": "CipherPoint-Movil-8.1.16-Android.apk",
   "fileSize": 23141713,
-  "sha256": "8ec48e6d054612a75039064120f023495a5af5ca86ef630479ebed60932ed466",
-  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.15/CipherPoint-Movil-8.1.15-Android.apk",
-  "fecha": "2026-12-09",
+  "sha256": "3629608546b7d9f16277362e5dfe565fe3b4bde7dc084c6a5638924be6d2b6d7",
+  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.16/CipherPoint-Movil-8.1.16-Android.apk",
+  "fecha": "2026-12-10",
   "requisitos": "Android 7 o superior · mismo WiFi de la tienda · PC con CipherPoint 8.0.2 o superior (funciona también con 7.0.3+)",
   "notas": [
-    "«Cifra Violeta» 8.1.15 — LA CAJA SE VISTIÓ DE ALTA GAMA: la ventana de entradas/salidas trae el desglose completo del turno (cada movimiento con concepto, monto, hora y usuario), conceptos propios configurables («Configurar conceptos»), avisos antes de registrar un movimiento raro (concepto no reconocido o proveedor nuevo) y ahora puedes CORREGIR el concepto o CANCELAR un movimiento del turno vivo — con candados: cada quien lo suyo, el dueño/administración puede todo, y lo que ya pasó a un corte no se toca.",
-    "HISTORIAL DE TICKETS con buscador de verdad: encuentra por producto (incluso dentro de ventas mezcladas, sin importar acentos) y por forma de pago (efectivo, tarjeta, transferencia o mixto), con la lista ordenada por días (HOY / AYER / fecha).",
-    "En los tickets abiertos de Caja se ven las PIEZAS DISPONIBLES de cada producto («· quedan N»; en granel son kilos) y la tarjeta pasa a «Dinero en caja (turno)» con el dinero real del turno abierto y su hora de inicio.",
-    "FLECHAS REPARADAS (bug real de la 8.1.14, hallado y curado por la hornada): recorrer todo el programa con el teclado vuelve a funcionar. La hornada completa pasó la prueba del agente SIM10000: 12,362 personas-uso en 10 familias de situaciones, 0 hallazgos, 0 errores de servidor, p95 de 230 ms.",
-    "Firma ESTABLE: el APK 8.1.15 lleva la MISMA firma que la 8.1.14 — actualiza encima SIN desinstalar. Solo quien venga de la 8.1.13 o anterior necesita una instalación limpia una sola vez; de aquí en adelante las hornadas suben solas."
+    "«Cifra Cian» 8.1.16 — EL CELULAR PONE MERCANCÍA: al escanear un código que YA está en tu inventario se abre «Entrada de mercancía» (número de piezas, fecha de caducidad, costo y proveedor) y la registra directo en la PC como lote + movimiento, con tu usuario y el nombre del celular en la bitácora. El producto nuevo sigue dando de alta desde el celular como siempre.",
+    "La PC 8.1.16 trae: editar la forma de pago de los tickets vendidos con marcos claros (solo tus tickets, solo el turno vivo; mixtos, crédito y cortes cerrados no se tocan), salidas con tipo y concepto editables SIN tocar el monto, historial clasificado por método/cliente/fecha/hora con contadores, e inventario que encuentra todo rápido (hasta 1000 filas, fusión de acentos sin tope, caché y aviso «buscando»).",
+    "Importante: la FIRMA del APK se renovó — la llave anterior se perdió con un reciclaje del taller (la nueva vive ya en un lugar que sobrevive). Por esta única vez: DESINSTALA la 8.1.15 del celular e instala esta 8.1.16 limpia; de aquí en adelante las hornadas vuelven a actualizar solas.",
+    "Las funciones reales del móvil siguen llegando fresco desde tu PC (movil.html se sirve vivo): con la PC 8.1.16 el celular recibe la entrada de mercancía sin tocar nada más.",
+    "El escáner por cámara en vivo de la cápsula sigue intacto; sin conexión segura la cámara en vivo se limita — usa la ruta por foto."
   ],
   "activo": true
 }
