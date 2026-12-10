@@ -1,17 +1,17 @@
 {
   "componente": "movil",
   "nombre": "CipherPoint Móvil (APK)",
-  "version": "8.1.17",
-  "fileName": "CipherPoint-Movil-8.1.17-Android.apk",
+  "version": "8.1.18",
+  "fileName": "CipherPoint-Movil-8.1.18-Android.apk",
   "fileSize": 23141713,
-  "sha256": "8b64b228ab68ba61d2e7144e0df9687a0d6dc384bde442c7d13b87b859094526",
-  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.17/CipherPoint-Movil-8.1.17-Android.apk",
+  "sha256": "cfc868d453beba6afd8a51fddc0aaf82f5058cd7e65584f83f53c6b9fdb38eac",
+  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.18/CipherPoint-Movil-8.1.18-Android.apk",
   "fecha": "2026-12-10",
   "requisitos": "Android 7 o superior · mismo WiFi de la tienda · PC con CipherPoint 8.0.2 o superior (funciona también con 7.0.3+)",
   "notas": [
-    "«Cifra Ámbar» 8.1.17 — el APK mantiene su escáner nativo (ML Kit) igual de rápido, y la PC 8.1.17 trae la cancelación de tickets con el PIN de 6 dígitos del administrador o dueño (el gerente y el propio usuario ya no autorizan cancelaciones).",
-    "Registro visible en el historial de la PC: pastillas CANCELADA / DEV. PARCIAL / PAGO EDITADO con filtros Estado (Todas · Canceladas · Con devolución · Editadas), y el método de pago siempre a la vista en cada fila.",
-    "La ventana de salidas y entradas quedó re-encuadrada (nada se sale del panel) y los botones de cancelación se leen completos. Nota: los PIN de 4 dígitos siguen sirviendo para entrar y para el corte de caja; el alta y el cambio de PIN aceptan 4 o 6 dígitos.",
+    "«Cifra Coral» 8.1.18 — AÑADIR STOCK DESDE EL CELULAR POR FIN FUNCIONA: escanea (o teclea) un código que ya tienes y se abre «Entrada de mercancía» con el nombre, la existencia que llevas, y piezas, caducidad, costo y proveedor. La PC 8.1.18 trae la cura — el celular recibe la página fresca de tu PC SIN instalar nada.",
+    "Pastilla nueva «Entrada de stock» en el escáner: agrega stock directo sin depender de la detección de catálogo; si el código no existe, ofrece darlo de alta.",
+    "El APK mantiene su escáner nativo (ML Kit) igual de rápido. Esta versión solo mantiene el lockstep de números con la PC — misma cura, mismo candado de permisos (agregar producto o registrar entradas).",
     "FIRMA ESTABLE — misma llave de la 8.1.16: actualiza encima SIN desinstalar nada."
   ],
   "activo": true
