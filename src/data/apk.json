@@ -1,18 +1,15 @@
 {
   "componente": "movil",
   "nombre": "CipherPoint Móvil (APK)",
-  "version": "8.1.18",
-  "fileName": "CipherPoint-Movil-8.1.18-Android.apk",
+  "version": "8.2.5",
+  "fileName": "CipherPoint-Movil-8.2.5-Android.apk",
   "fileSize": 23141713,
-  "sha256": "cfc868d453beba6afd8a51fddc0aaf82f5058cd7e65584f83f53c6b9fdb38eac",
-  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.1.18/CipherPoint-Movil-8.1.18-Android.apk",
-  "fecha": "2026-12-10",
+  "sha256": "79ed2ca70084aede3299aaab0ad3e5e9c39e4226d9cb58892dc23209762e60e5",
+  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.2.5/CipherPoint-Movil-8.2.5-Android.apk",
+  "fecha": "2026-12-11",
   "requisitos": "Android 7 o superior · mismo WiFi de la tienda · PC con CipherPoint 8.0.2 o superior (funciona también con 7.0.3+)",
   "notas": [
-    "«Cifra Coral» 8.1.18 — AÑADIR STOCK DESDE EL CELULAR POR FIN FUNCIONA: escanea (o teclea) un código que ya tienes y se abre «Entrada de mercancía» con el nombre, la existencia que llevas, y piezas, caducidad, costo y proveedor. La PC 8.1.18 trae la cura — el celular recibe la página fresca de tu PC SIN instalar nada.",
-    "Pastilla nueva «Entrada de stock» en el escáner: agrega stock directo sin depender de la detección de catálogo; si el código no existe, ofrece darlo de alta.",
-    "El APK mantiene su escáner nativo (ML Kit) igual de rápido. Esta versión solo mantiene el lockstep de números con la PC — misma cura, mismo candado de permisos (agregar producto o registrar entradas).",
-    "FIRMA ESTABLE — misma llave de la 8.1.16: actualiza encima SIN desinstalar nada."
+    "«Cifra Rubí» 8.2.5 — LA PC Y EL CELULAR EN LA MISMA VERSIÓN: cancelar ventas ya no falla aunque el producto se haya eliminado; la ventana de cancelar se lee alineada; el corte de caja desglosa salidas y entradas también en la página Ventas y en los cortes viejos; y los temas de colores por fin cambian todo el programa (tema nuevo Rubí). El celular recibe la página fresca de tu PC SIN instalar nada; el APK 8.2.5 (versionCode 8250) va en lockstep con la misma firma estable — actualiza encima sin desinstalar."
   ],
   "activo": true
 }
