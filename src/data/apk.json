@@ -1,12 +1,12 @@
 {
   "componente": "movil",
   "nombre": "CipherPoint Móvil (APK)",
-  "version": "8.2.6",
-  "fileName": "CipherPoint-Movil-8.2.6-Android.apk",
+  "version": "8.2.7",
+  "fileName": "CipherPoint-Movil-8.2.7-Android.apk",
   "fileSize": 23141713,
-  "sha256": "005d97af96dabec1c0bc5c40c54a41798f24136716bea2d1132775301f0be09b",
-  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.2.6/CipherPoint-Movil-8.2.6-Android.apk",
+  "sha256": "b3737b2a2ff32ba36cf396ca6f479f294258372d7e6e22e2954d059d9bd0c49f",
+  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.2.7/CipherPoint-Movil-8.2.7-Android.apk",
   "fecha": "2026-12-12",
   "requisitos": "Android 7 o superior · mismo WiFi de la tienda · PC con CipherPoint 8.0.2 o superior (funciona también con 7.0.3+)",
-  "notas": "PC y APK en lockstep 8.2.6 «Cifra Turquesa». La cura viaja en la PC: tu celular no instala nada para verla. Firma estable: actualiza encima sin desinstalar."
+  "notas": "PC y APK en lockstep 8.2.7 «Cifra Jacinto». La cura viaja en la PC: tu celular no instala nada para verla. Firma estable: actualiza encima sin desinstalar."
 }
