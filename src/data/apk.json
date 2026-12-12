@@ -1,15 +1,12 @@
 {
   "componente": "movil",
   "nombre": "CipherPoint Móvil (APK)",
-  "version": "8.2.5",
-  "fileName": "CipherPoint-Movil-8.2.5-Android.apk",
+  "version": "8.2.6",
+  "fileName": "CipherPoint-Movil-8.2.6-Android.apk",
   "fileSize": 23141713,
-  "sha256": "79ed2ca70084aede3299aaab0ad3e5e9c39e4226d9cb58892dc23209762e60e5",
-  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.2.5/CipherPoint-Movil-8.2.5-Android.apk",
-  "fecha": "2026-12-11",
+  "sha256": "005d97af96dabec1c0bc5c40c54a41798f24136716bea2d1132775301f0be09b",
+  "url": "https://github.com/SELLplusOFICIAL/sell-plus-central/releases/download/v8.2.6/CipherPoint-Movil-8.2.6-Android.apk",
+  "fecha": "2026-12-12",
   "requisitos": "Android 7 o superior · mismo WiFi de la tienda · PC con CipherPoint 8.0.2 o superior (funciona también con 7.0.3+)",
-  "notas": [
-    "«Cifra Rubí» 8.2.5 — LA PC Y EL CELULAR EN LA MISMA VERSIÓN: cancelar ventas ya no falla aunque el producto se haya eliminado; la ventana de cancelar se lee alineada; el corte de caja desglosa salidas y entradas también en la página Ventas y en los cortes viejos; y los temas de colores por fin cambian todo el programa (tema nuevo Rubí). El celular recibe la página fresca de tu PC SIN instalar nada; el APK 8.2.5 (versionCode 8250) va en lockstep con la misma firma estable — actualiza encima sin desinstalar."
-  ],
-  "activo": true
+  "notas": "PC y APK en lockstep 8.2.6 «Cifra Turquesa». La cura viaja en la PC: tu celular no instala nada para verla. Firma estable: actualiza encima sin desinstalar."
 }
