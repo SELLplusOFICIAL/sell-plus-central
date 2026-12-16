@@ -67,6 +67,18 @@ export async function POST(req: NextRequest) {
       }
     }
 
+    // externalUrl (p. ej. GitHub Releases de la casa): solo dominio oficial.
+    let externalUrl = String(body.externalUrl || '').trim()
+    if (externalUrl && !externalUrl.startsWith('https://github.com/SELLplusOFICIAL/')) {
+      externalUrl = ''
+    }
+    if (externalUrl && !fileName) {
+      try {
+        fileName = String(externalUrl.split('/').pop() || '')
+      } catch {
+        fileName = ''
+      }
+    }
     const datos = {
       titulo: String(body.nombre || body.titulo || `Sell-Plus ${version}`),
       notas: String(body.notas || ''),
@@ -74,6 +86,7 @@ export async function POST(req: NextRequest) {
       fileSize,
       sha256,
       activo: body.publicado === undefined ? true : !!body.publicado,
+      ...(externalUrl ? { externalUrl } : {}),
     }
 
     const v = await db.version.upsert({
