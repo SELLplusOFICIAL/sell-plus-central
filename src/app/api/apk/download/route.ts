@@ -9,7 +9,9 @@ export const dynamic = 'force-dynamic'
  * versión nueva, esta URL sigue funcionando (el teléfono se actualiza desde aquí).
  */
 export async function GET() {
-  if (!apkData.activo || !apkData.url) {
+  // El gate real es la URL del canal oficial (apk.json). Antes se exigía un campo
+  // `activo` que nunca existió en apk.json — la ruta contestaba 404 siempre.
+  if (!apkData.url) {
     return NextResponse.json({ error: 'APK no disponible por el momento' }, { status: 404 })
   }
   return NextResponse.redirect(apkData.url, 302)

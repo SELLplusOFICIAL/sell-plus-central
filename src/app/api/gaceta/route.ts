@@ -2,16 +2,23 @@ import { NextRequest } from 'next/server'
 import { corsJson, corsOptions } from '@/lib/central'
 import { db } from '@/lib/db'
 import { resumenDe } from '@/lib/resumenes'
+import { CANASTA_SNAPSHOT } from '@/lib/canasta-snapshot'
 
 export const dynamic = 'force-dynamic'
 
 /**
- * GACETA SELL-PLUS — 8.3.6 «Cifra Cianita»
+ * GACETA SELL-PLUS — 8.3.11 «Cifra Granate»
  * ========================================
  * Información INFORMATIVA del día, tomada SOLO de fuentes confiables y
  * oficiales (regla del dueño). La Gaceta no opina, no predice y no
  * inventa: cada renglón trae su dato, su fuente y su fecha.
  *
+ *   · CANASTA BÁSICA (24 alimentos): precios oficiales observados por
+ *     PROFECO en el programa Quién es Quién en los Precios (QQP) — el
+ *     snapshot vive en src/lib/canasta-snapshot.ts y se refresca con el
+ *     script de la casa (cada alimento trae su fecha de observación).
+ *   · CANASTA PACIC: costo más bajo y más alto por canasta completa,
+ *     tal cual los publica PROFECO en su monitoreo semanal oficial.
  *   · Tipo de cambio USD→MXN y EUR→MXN: Banco Central Europeo (BCE),
  *     tasas de referencia oficiales vía frankfurter.app (sin token).
  *   · Próximo día de descanso obligatorio en México: Ley Federal del
@@ -22,7 +29,9 @@ export const dynamic = 'force-dynamic'
  * El POS consulta este endpoint al abrir la Gaceta. Si el POS NO tiene
  * Internet, la Gaceta NO se emite hasta reconectar (regla del dueño):
  * ese comportamiento vive en el POS — aquí solo servimos datos frescos
- * y etiquetados con su fuente.
+ * y etiquetados con su fuente. El programa dibuja los renglones de
+ * `items` tal cual (banda y Mensajes del dueño); `canasta` lleva el
+ * detalle completo para la página /gaceta de la Central.
  */
 
 type ItemGaceta = {
@@ -92,11 +101,48 @@ function festivosMX(hoy: Date): Array<{ dia: Date; nombre: string }> {
 }
 
 const SRC_BCE = 'Banco Central Europeo — tipo de cambio de referencia'
+const SRC_PROFECO = 'PROFECO — Quién es Quién en los Precios (precios observados)'
 
 export async function GET(req: NextRequest) {
   const emitidoEn = new Date().toISOString()
   const hoy = new Date()
   const items: ItemGaceta[] = []
+
+  // — CANASTA BÁSICA: precios oficiales PROFECO (snapshot de la casa) —
+  try {
+    const conPrecio = (CANASTA_SNAPSHOT.productos as ReadonlyArray<{
+      clave: string; nombre: string; presentacion: string;
+      promedio: number | null; min: number | null; max: number | null; tiendas: number; fecha: string | null;
+    }>).filter((p) => p.promedio !== null)
+
+    if (conPrecio.length > 0) {
+      const fmt = (n: number) => `$${n.toFixed(2)}`
+      const resumenBanda = conPrecio
+        .map((p) => `${p.nombre} ${fmt(p.promedio as number)}`)
+        .join(' · ')
+      items.push({
+        tipo: 'canasta',
+        titulo: 'Canasta básica — precios de referencia (PROFECO)',
+        dato: resumenBanda,
+        fuente: `${SRC_PROFECO} · ${CANASTA_SNAPSHOT.ciudad}`,
+        url: CANASTA_SNAPSHOT.urlFuente,
+        fechaDato: conPrecio.map((p) => p.fecha).sort().at(-1) ?? null,
+      })
+    }
+  } catch { /* el snapshot siempre viaja con el código; nunca debe fallar */ }
+
+  // — Canasta PACIC: costo mínimo y máximo por canasta completa (boletín oficial semanal) —
+  try {
+    const pacic = CANASTA_SNAPSHOT.pacic
+    items.push({
+      tipo: 'canasta_pacic',
+      titulo: `Canasta de 24 productos — costo por canasta (${pacic.vigencia.toLowerCase()})`,
+      dato: `desde ${fmtPacic(pacic.min.precio)} (${pacic.min.establecimiento}, ${pacic.min.ciudad}) hasta ${fmtPacic(pacic.max.precio)} (${pacic.max.establecimiento}, ${pacic.max.ciudad})`,
+      fuente: pacic.fuente,
+      url: pacic.urlFuente,
+      fechaDato: pacic.edicion,
+    })
+  } catch { /* idem */ }
 
   // — Tipo de cambio (BCE, referencia oficial) —
   try {
@@ -167,8 +213,21 @@ export async function GET(req: NextRequest) {
     emisora: 'Gaceta Sell-Plus',
     emitidoEn,
     nota: 'Informativa: solo datos de fuentes confiables y oficiales. Sin Internet, el POS no la emite hasta reconectar.',
+    // Detalle completo de la canasta básica (página /gaceta de la Central):
+    canasta: {
+      actualizadoEn: CANASTA_SNAPSHOT.generadoEn,
+      ciudad: CANASTA_SNAPSHOT.ciudad,
+      fuente: CANASTA_SNAPSHOT.fuente,
+      urlFuente: CANASTA_SNAPSHOT.urlFuente,
+      metodo: CANASTA_SNAPSHOT.metodo,
+      productos: CANASTA_SNAPSHOT.productos,
+    },
     items,
   })
+}
+
+function fmtPacic(n: number): string {
+  return `$${Number(n).toFixed(2)}`
 }
 
 export async function OPTIONS() {
