@@ -62,6 +62,41 @@ export async function PATCH(
     return NextResponse.json({ error: 'sin_cambios' }, { status: 400, headers: CORS_HEADERS })
   }
 
+  // Candado optimista (aditivo — riesgo L4 de la era 8.5): si el cliente envía
+  // candadoISO (el actualizadoEn que VIO en su última lectura), se verifica que
+  // la fila siga igual: si otro turno la movió desde entonces, se rechaza con
+  // 409 junto a la fila actual, para que nadie pise el trabajo de nadie.
+  // Sin candadoISO, el PATCH se comporta exactamente como siempre.
+  const candadoISO = typeof body?.candadoISO === 'string' ? body.candadoISO.trim() : null
+  if (candadoISO) {
+    const actual = await db.solicitud.findUnique({ where: { id: solicitudId } })
+    if (!actual) {
+      return NextResponse.json(
+        { error: 'no_encontrada', mensaje: 'Esa solicitud ya no existe.' },
+        { status: 404, headers: CORS_HEADERS }
+      )
+    }
+    const marca = new Date(candadoISO).getTime()
+    const fila = new Date(actual.actualizadoEn as unknown as string | number | Date).getTime()
+    if (Number.isNaN(marca)) {
+      return NextResponse.json(
+        { error: 'candado_invalido', mensaje: 'candadoISO no es una fecha ISO válida.' },
+        { status: 400, headers: CORS_HEADERS }
+      )
+    }
+    if (!Number.isNaN(fila) && fila > marca + 2000) {
+      return NextResponse.json(
+        {
+          error: 'otro_turno_la_trabaja',
+          mensaje:
+            'La solicitud cambió desde tu última lectura: otro turno ya la está trabajando. Vuelve a leerla y decide.',
+          solicitud: actual,
+        },
+        { status: 409, headers: CORS_HEADERS }
+      )
+    }
+  }
+
   const solicitud = await db.solicitud.update({ where: { id: solicitudId }, data })
   return NextResponse.json({ ok: true, solicitud }, { headers: CORS_HEADERS })
 }
